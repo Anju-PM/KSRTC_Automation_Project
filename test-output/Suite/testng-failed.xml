@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="testpkg.Cancellationtest">
+        <methods>
+          <include name="contactdetails"/>
+          <include name="setup"/>
+          <include name="tickets"/>
+          <include name="canceltest"/>
+          <include name="psgdetails"/>
+          <include name="objmethod"/>
+          <include name="triptbook"/>
+          <include name="bookingtest"/>
+        </methods>
+      </class> <!-- testpkg.Cancellationtest -->
+      <class name="testpkg.Feedbacktest">
+        <methods>
+          <include name="setup"/>
+          <include name="contactdetails"/>
+          <include name="objmethod"/>
+        </methods>
+      </class> <!-- testpkg.Feedbacktest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
